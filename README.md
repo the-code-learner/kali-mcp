@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./assets/repository-banner.svg" alt="kali-mcp — repository banner" width="100%" />
+</p>
+
 # Kali MCP
 
 **A self-hosted MCP control plane for authorized security assessments with Kali Linux.** Manage Kali tools, execution jobs, network reconnaissance, MCP clients and appliance settings through an authenticated WebUI or an SSH-friendly CLI.
